@@ -18,3 +18,20 @@ O que foi feito:
 Arquivos do projeto:
 - Arquivo .pkt em Projeto_1/project_pkt/
 - Prints dos testes em Projeto_1/Evidence/
+
+---
+
+### 02 - Inter-Network Routing
+Pasta: [project_2](./project_2/)
+
+![Topology](./project_2/Evidence/Topology.png)
+
+O que foi feito:
+- Conexao de duas redes locais (`192.168.1.0/24` e `192.168.2.0/24`) usando um roteador Cisco 1941 (`Router0`) e dois switches (`Switch0` e `Switch1`).
+- Configuracao de enderecos IPv4, mascaras e Default Gateway nos computadores (`PC0` a `PC3`) e nas interfaces do roteador.
+- Testes de comunicacao local e remota com `ping` e verificacao do salto pelo gateway com `tracert`.
+- Consulta das interfaces e rotas do roteador com `show ip interface brief` e `show ip route`.
+
+Arquivos do projeto:
+- Arquivo .pkt em project_2/project_pkt/
+- Prints dos testes em project_2/Evidence/
