@@ -22,9 +22,9 @@ Arquivos do projeto:
 ---
 
 ### 02 - Inter-Network Routing
-Pasta: [project_2](./project_2/)
+Pasta: [project_2](./Projeto_2/)
 
-![Topology](./project_2/Evidence/Topology.png)
+![Topology](./Projeto_2/Evidence/Topology.png)
 
 O que foi feito:
 - Conexao de duas redes locais (`192.168.1.0/24` e `192.168.2.0/24`) usando um roteador Cisco 1941 (`Router0`) e dois switches (`Switch0` e `Switch1`).
