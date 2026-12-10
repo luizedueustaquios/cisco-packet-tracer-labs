@@ -22,7 +22,7 @@ Arquivos do projeto:
 ---
 
 ### 02 - Inter-Network Routing
-Pasta: [project_2](./Projeto_2/)
+Pasta: [Projeto_2](./Projeto_2/)
 
 ![Topology](./Projeto_2/Evidence/Topology.png)
 
@@ -33,5 +33,5 @@ O que foi feito:
 - Consulta das interfaces e rotas do roteador com `show ip interface brief` e `show ip route`.
 
 Arquivos do projeto:
-- Arquivo .pkt em project_2/project_pkt/
-- Prints dos testes em project_2/Evidence/
+- Arquivo .pkt em Projeto_2/project_pkt/
+- Prints dos testes em Projeto_2/Evidence/
