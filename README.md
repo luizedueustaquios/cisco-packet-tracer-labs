@@ -48,6 +48,6 @@ O que foi feito:
 - Configuracao de enderecos ipv4 com sub mascaras diferentes.
 - Consulta das interfaces e rotas do roteador com `show ip interface brief`.
 
-  Arquivos do projeto:
+Arquivos do projeto:
 - Arquivo `.pkt` em Projeto_3/
 - Prints dos testes em Projeto_3/Evidence/
