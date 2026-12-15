@@ -45,7 +45,7 @@ Pasta: [Projeto_3](./Projeto_3/)
 
 O que foi feito:
 - Dividi 3 sub-redes distintas (/26, /27 e /28) e fiz a conexao entre as 3 sub-redes.
-- Configuracao de enderecos ipv4 com sub mascaras diferentes.
+- Configuracao de enderecos ipv4 com mascaras de sub-rede diferentes.
 - Consulta das interfaces e rotas do roteador com `show ip interface brief`.
 
 Arquivos do projeto:
