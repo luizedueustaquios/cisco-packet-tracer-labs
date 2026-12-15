@@ -35,3 +35,19 @@ O que foi feito:
 Arquivos do projeto:
 - Arquivo .pkt em Projeto_2/project_pkt/
 - Prints dos testes em Projeto_2/Evidence/
+
+---
+
+### 03 - VLSM IPv4 Subnet Design and Routing
+Pasta: [Projeto_3](./Projeto_3/)
+
+![Topology](/Projeto_3/Evidence/Topology.png)
+
+O que foi feito:
+- Dividi 3 sub-redes distintas (/26, /27 e /28) e fiz a conexao entre as 3 sub-redes.
+- Configuracao de enderecos ipv4 com sub mascaras diferentes.
+- Consulta das interfaces e rotas do roteador com `show ip interface brief`.
+
+  Arquivos do projeto:
+- Arquivo `.pkt` em Projeto_3/
+- Prints dos testes em Projeto_3/Evidence/
