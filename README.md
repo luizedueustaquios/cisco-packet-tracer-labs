@@ -41,7 +41,7 @@ Arquivos do projeto:
 ### 03 - VLSM IPv4 Subnet Design and Routing
 Pasta: [Projeto_3](./Projeto_3/)
 
-![Topology](/Projeto_3/Evidence/Topology.png)
+![Topology](/Projeto_3/Evidence/topology.png)
 
 O que foi feito:
 - Dividi 3 sub-redes distintas (/26, /27 e /28) e fiz a conexao entre as 3 sub-redes.
